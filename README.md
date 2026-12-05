@@ -2,6 +2,12 @@
 
 Building hands-on cybersecurity projects while working toward a role in the field. Below is my security project portfolio, each one built end-to-end with real evidence rather than write-ups alone.
 
+## TechLounge projects
+
+| [TechLoungeTweaks](https://github.com/RaheemC4/tech-tips) | [TechLoungeOS Builder](https://github.com/RaheemC4/TechLoungeOS-Builder) |
+|---|---|
+| Tune and manage an installed Windows system. | Build customised Windows installation media. |
+
 ## Security Projects
 
 | Project | What it covers |
